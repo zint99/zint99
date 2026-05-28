@@ -23,6 +23,7 @@ src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-
 
 ## Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [深入学习 Transformer](https://blog-pure-eta.vercel.app/blog/Dive-into-transformer)
 - [2025 年终总结](https://blog-pure-eta.vercel.app/blog/2025-review)
 - [新电脑开荒手册](https://blog-pure-eta.vercel.app/blog/new-pc-setup-guide)
 <!-- BLOG-POST-LIST:END -->
